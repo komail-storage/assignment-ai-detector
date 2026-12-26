@@ -22,16 +22,74 @@ A first-semester ICAT project that gives a rough estimate of whether assignment 
 
 ```mermaid
 flowchart LR
-    A[Upload a file or paste text] --> B[Analyze in the browser] --> C[Scores and details]
+    A[Upload files or paste text] --> B[Read the text] --> C[Check writing patterns] --> D[Scores, preview and report]
 ```
 
-It looks at patterns such as repeated words and how predictable the sentences are. It does not use an AI model.
+It looks for patterns in the writing. It does not use an AI model.
 
-## ▶️ Run it
-Download the project and open `index.html` in a browser. An internet connection is needed for the file-reading libraries.
+## 📊 What the results mean
+
+| Result | Meaning |
+|---|---|
+| **AI likelihood** | A rough estimate from writing patterns |
+| **Mark / 100** | An automatic writing score, not a real grade |
+| **Top repeated words** | Words used most often |
+| **Detected subjects** | Guessed from keywords |
+| **Code content** | How much of the text looks like code |
+| **Image / screenshot likely** | A large file with very little readable text |
+
+### How the mark is calculated
+
+| Part | Weight |
+|---|:---:|
+| Structure | 20% |
+| Clarity | 20% |
+| Language | 15% |
+| Content depth | 15% |
+| Originality | 10% |
+| Relevance | 10% |
+| Consistency | 10% |
+
+## 🔎 Questions you might have
+
+**Are my files uploaded to a server?**
+The analysis happens in your browser.
+
+**Can it prove someone used AI?**
+No. It can be wrong in both directions.
+
+**Does it check the internet for plagiarism?**
+No. It only compares the documents you upload together.
+
+**What format is the downloaded report?**
+JSON.
+
+## ▶️ Run it yourself
+1. Download or clone this repo.
+2. Open `index.html` in your browser.
+
+An internet connection is needed for the file-reading libraries.
 
 ## 🛠️ Built with
 HTML, CSS, JavaScript, Mammoth.js, PDF.js
 
-## 📚 What I learned
-_Add two or three things in your own words._
+## 🚧 Limits
+- Pattern checks are simple and short texts can give odd results
+- Scanned pages and images are not read as text
+
+## 💭 Ideas for later
+- Show why a text got its score
+- Make the report easier to read than JSON
+- Test the scoring on more samples
+
+---
+
+<div align="center">
+
+### 🎓 A first-semester project, built to learn
+
+**Treat the score as a clue, then read the work yourself.**
+
+[▶️ Try it](https://zafarikomail-cmd.github.io/assignment-ai-detector/) · [👤 More of my projects](https://github.com/zafarikomail-cmd)
+
+</div>
