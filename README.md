@@ -1,50 +1,29 @@
-# Web-Based Assignment Plagiarism & AI Content Detection Tool
+# 🔍 Assignment AI Detector
 
-Simple academic project demonstrating local plagiarism and AI-like content detection without external APIs.
+A first-semester ICAT project that gives a rough estimate of whether assignment text looks AI-written. It runs in the browser.
 
-Files:
-- `index.html` — main UI
-- `style.css` — basic styling
-- `script.js` — detection logic and UI wiring
-- `reference.txt` — sample reference text used for similarity checks
+> ⚠️ **This is a guess, not proof.** It uses simple writing patterns and can be wrong. Don't use it to accuse anyone.
 
-How to use:
-1. Open `index.html` in a browser (double-click or serve from a local server).
-2. Upload a `.txt` file or paste text into the textarea.
-3. Click "Analyze" to get:
-   - Word count
-   - Sentence count
-   - Average sentence length
-   - Plagiarism / similarity percentage (compares words to `reference.txt`)
-   - AI-generated likelihood percentage and label (Human-written / Mixed / Likely AI-generated)
+## ✨ What it does
+- Reads TXT, DOCX and PDF files
+- Scores how AI-like the writing looks
+- Compares uploaded documents with each other for similar wording
+- Shows more details for each file
 
-Notes & limitations:
-- This project uses simple, explainable heuristics suitable for coursework. It is not production-grade.
-- AI detection is only an estimation. See the disclaimer in the UI.
-- No external APIs or network calls are required except loading `reference.txt` locally.
+## ⚙️ How it works
 
-Server mode (recommended for PDF / DOCX support):
-
-1. Install dependencies (Node.js required):
-
-```bash
-npm install
+```mermaid
+flowchart LR
+    A[Upload a file or paste text] --> B[Analyze in the browser] --> C[Scores and details]
 ```
 
-2. Start the server:
+It looks at patterns such as repeated words and how predictable the sentences are. It does not use an AI model.
 
-```bash
-npm start
-```
+## ▶️ Run it
+Download the project and open `index.html` in a browser. An internet connection is needed for the file-reading libraries.
 
-3. Open the app at `http://localhost:3000/index.html` and upload `.txt`, `.pdf`, or `.docx` files.
+## 🛠️ Built with
+HTML, CSS, JavaScript, Mammoth.js, PDF.js
 
-Notes:
-- The server uses `pdf-parse` and `mammoth` to extract text from PDF and DOCX files.
-- AI detection is an estimation based on simple linguistic heuristics.
-
-Ideas for extension:
-- Use multiple reference files or simple n-gram overlap for stronger plagiarism checks.
-- Add a settings panel to tune weights used in AI-likelihood computation.
-
-Enjoy and modify for learning!
+## 📚 What I learned
+_Add two or three things in your own words._
