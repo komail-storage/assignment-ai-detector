@@ -2,13 +2,21 @@
 
 A first-semester ICAT project that gives a rough estimate of whether assignment text looks AI-written. It runs in the browser.
 
+**[▶️ Try it live](https://zafarikomail-cmd.github.io/assignment-ai-detector/)**
+
+![Analysis results](screenshots/results.png)
+
 > ⚠️ **This is a guess, not proof.** It uses simple writing patterns and can be wrong. Don't use it to accuse anyone.
 
 ## ✨ What it does
-- Reads TXT, DOCX and PDF files
+- Reads TXT, DOCX and PDF files, up to 30 at once
 - Scores how AI-like the writing looks
 - Compares uploaded documents with each other for similar wording
-- Shows more details for each file
+- Highlights sentences in a file preview
+- Lets you download a report
+
+## 📸 File preview
+![File preview with highlighted sentences](screenshots/details.png)
 
 ## ⚙️ How it works
 
